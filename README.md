@@ -8,9 +8,10 @@ No backend, no frameworks — just pure frontend magic.
 - Runs fully in browser
 
 ## Demo
-👉 [Live on GitHub Pages](https://addin-alt.github.io/ScriptWatch-web/)
+👉 [Live on:  https://addin-alt.github.io/ScriptWatch-web/](https://addin-alt.github.io/ScriptWatch-web/)
 
 ## How to Run
 1. Clone this repo
    ```bash
    git clone https://github.com/addin-alt/ScriptWatch-web.git
+
