@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScriptWatch - Advanced Stopwatch</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .stopwatch {
+      flex: 1; /* pushes footer to bottom */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    footer {
+      background: #ffffff00;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    footer .social-icons a {
+      margin: 0 10px;
+      color: white;
+      font-size: 20px;
+      transition: color 0.3s;
+    }
+
+    footer .social-icons a:hover {
+      color: #ff4b5c;
+    }
+  </style>
+</head>
+<body>
+  <div class="stopwatch">
+    <h1 id="display">00:00:00:000</h1>
+    <div class="buttons">
+      <button onclick="start()">Start</button>
+      <button onclick="stop()">Stop</button>
+      <button onclick="reset()">Reset</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ScriptWatch. All Rights Reserved.</p>
+    <p>Connect with Developer-</p>
+    <div class="social-icons">
+      <a href="https://facebook.com/addin.alt" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://instagram.com/addin_alt" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://linkedin.com/addin-alt" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+    
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

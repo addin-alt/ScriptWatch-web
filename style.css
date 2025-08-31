@@ -1,0 +1,56 @@
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  font-family: 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.stopwatch {
+  text-align: center;
+}
+
+#display {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  color: #22d3ee;
+}
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  text-align: center;
+
+  color: #fff;
+  font-size: 14px;
+}
+
+footer .social-links a {
+  color: #00bfff;
+  text-decoration: none;
+  margin: 0 8px;
+  transition: color 0.3s;
+}
+
+footer .social-links a:hover {
+  color: #ff9800;
+}
+
+
+button {
+  background: #22d3ee;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #0ea5e9;
+}
